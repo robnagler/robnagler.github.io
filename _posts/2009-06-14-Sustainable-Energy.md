@@ -18,8 +18,8 @@ behind everything: from cell phone charges to tidal energy.  I learned
 more about energy production and consumption through this book than
 any other source.
 
-MacKay has great sense of humor.  He uses it to great effect, because
-it lightens up all the numbers in this book.  He goes to great lenghts
+MacKay has a great sense of humor.  He uses it to great effect, because
+it lightens up all the numbers in this book.  He goes to great lengths
 to make the book readable by non-numeric people.  If you want the
 calculations, you go to the back of the book, where he provides the
 equations in gory detail.  I made it through most of the technical
@@ -92,7 +92,7 @@ part.
 
 > [k824] Maybe 10%? Then we conclude: if we covered the windiest 10% of
 > the country with windmills (delivering 2 W/m2), we would be able to
-> generate 20 kWh/d per person, which ishalf of the power used by
+> generate 20 kWh/d per person, which is half of the power used by
 > driving an average fossil-fuel car 50 km per day.
 
 
@@ -140,7 +140,7 @@ part.
 
 > [k1430] Something I'd like you to notice about this race, though, is
 > this contrast: how easy it is to toss a bigger log on the consumption
-> fire, and howdifficult it is to grow the production stack. As I write
+> fire, and how difficult it is to grow the production stack. As I write
 > this paragraph, I'm feeling a little cold, so I step over to my
 > thermostat and turn it up. It's so simple for me to consume an extra
 > 30 kWh per day. But squeezing an extra 30 kWh per day per person from
@@ -159,11 +159,11 @@ part.
 > electricity. Horror! Ban windmills! We also learn, moreover, that
 > traffic kills one million birds per year in Denmark.
 > Thirty-times-greater horror! Thirty-times-greater incentive to ban
-> cars! And in Britain, 55 million birds per year are killed bycats
+> cars! And in Britain, 55 million birds per year are killed by cats
 > (figure 10.6). Going on emotions alone, I would like to live in a
 > country with virtually no cars, virtually no windmills, and with
 > plenty of cats and birds (with the cats that prey on birds perhaps
-> being preyed upon by Norwegian whitetailed eagles, to even things
+> being preyed upon by Norwegian white-tailed eagles, to even things
 > up). But what I really hope is that decisions about cars and windmills
 > are made by careful rational thought, not by emotions alone. Maybe we
 > do need the windmills!
@@ -197,7 +197,7 @@ I don't like the switching from kg to lb.
 > or 170 kg of animal (since about two thirds of the animal gets turned
 > into meat). And if the 170 kg of animal has similar power requirements
 > to a human (whose 65 kg burns 3 kWh/d) then the power required to fuel
-> the meat habit is 3 kWh/d 170 kgx 65 kg =~ 8 kWh/d.
+> the meat habit is 3 kWh/d x 170 kg / 65 kg =~ 8 kWh/d.
 
 
 
@@ -226,7 +226,7 @@ I don't like the switching from kg to lb.
 > comparison, driving an average car emits 183 g/km.
 
 
-This is abrilliant example of the law of large numbers and
+This is a brilliant example of the law of large numbers and
 stellar forces. The little bit that the earth slows down causes the
 oceans to move. Stop and think about that power requirement.
 
@@ -237,9 +237,9 @@ oceans to move. Stop and think about that power requirement.
 > of the spinning earth. The earth is very gradually slowing down.
 
 
-Lacking physics accumen has its benefits for me. When someone
+Lacking physics acumen has its benefits for me. When someone
 doesn't publish a computable result it's probably because the results
-stink. More importantly I think all energy problems distill in fiscal
+stink. More importantly I think all energy problems distill into fiscal
 values, dollars. If someone could make money off of tides (even
 semi-plausibly, i.e., enough to fool investors) they would be doing it
 already.
@@ -333,7 +333,7 @@ already.
 > speculative approach, researched by Sandia National Laboratories in
 > the 1970s, is to drill all the way down to magma at temperatures of
 > 600--1300 degrees C, perhaps 15 km deep, and get power there. The
-> websitewww.magma-power.com reckons that the heat in pools of magma
+> website www.magma-power.com reckons that the heat in pools of magma
 > under the US would cover US energy consumption for 500 or 5000 years,
 > and that it could be extracted economically.
 
@@ -532,7 +532,7 @@ not the length of the drive.
 > assumed that all such electricity savings are cancelled out by the
 > miracle of growth. Growth is one of the tenets of our society: people
 > are going to be wealthier, and thus able to play with more
-> gadgets. The demand for ever-moresuperlative computer games forces
+> gadgets. The demand for ever-more superlative computer games forces
 > computers' power consumption to increase. Last decade's computers used
 > to be thought pretty neat, but now they are found useless, and must be
 > replaced by faster, hotter machines.
@@ -575,7 +575,7 @@ not the length of the drive.
 
 Accountability is not something we can make happen, but we can
 calculate the cost of errors in lives, land, and money. All systems
-are imperfect, which is what this book is about so I don't think you
+are imperfect, which is what this book is about, so I don't think you
 can talk about economics only when it is convenient. What is the cost
 of large windmills in terms of lives lost constructing them? People
 regularly fall off of oil rigs or die of cancer due to leaks from
@@ -596,7 +596,7 @@ toxic chemicals from refineries and fossil fuel devices.
 > [k3535] So if we got our electricity from sources with a death rate of
 > 1 death per GWy, that would mean the British electricity supply system
 > was killing 45 people per year. For comparison, 3000 people die per
-> year on Britain's roads. So, if you arenot campaigning for the
+> year on Britain's roads. So, if you are not campaigning for the
 > abolition of roads, you may deduce that " death per GWy" is a death
 > rate that, while sad, you might be content to live with. Obviously, 0.
 
