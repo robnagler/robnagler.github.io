@@ -13,16 +13,11 @@ Gandhi and Millennials have a lot in common. Passive resistance and self-destruc
 You aren't a Helicopter Parent, of course. I don't think I am. My son just turned 18, and I bought him a car a few weeks ago. To my mind, he needs a safe car to get on with life. He isn't going to college so he'll need it for work. He'll have to pay for gas and insurance and pay off the loan, eventually. Yeah, I am enabling him. Perhaps I'll sell it by the time I'm done with this article.
 
 People will tell you Millennials are Deluded Narcissists, or
-[their parents made them that way](http://n99.us/hxk).
-I don't buy that. Narcissism isn't a new problem:
-
-
-> "The children now love luxury; they have bad manners, contempt for authority; they show disrespect for elders and love chatter in place of exercise. Children are now tyrants, not the servants of their households. They no longer rise when elders enter the room. They contradict their parents, chatter before company, gobble up dainties at the table, cross their legs, and tyrannize their teachers." --
-> [Socrates](http://n99.us/aff)
+[their parents made them that way](https://www.sciencedaily.com/releases/2015/03/150309145019.htm).
+I don't buy that. Narcissism isn't a new problem.
 
 Millennials have it rough. Their grandparents are from the Greatest Generation: "When I was your age, I had to walk 10 miles to school and back and do my chores and homework before bed." The Greatest Generation put their kids through college by washing floors. Baby Boomers had to live through the Cold War, Race Riots, and Hyper-Inflation. Middle Class Millennials in the US have everything they need, but something is still wrong. Youth Suicide has been
-[on the rise for decades](http://n99.us/mdh) and has been
-[for some time](http://n99.us/omb).
+[on the rise for some time](http://n99.us/omb).
 
 The pressure on kids nowadays is intense. YouTube and Instagram show you that you can't do it better. It used to be that when you won a hockey game, you were on top of the world. Now you have to be on the Colorado Select team to be any good. Even then, you are
 [not better than a 9-year-old](http://n99.us/hxr).
